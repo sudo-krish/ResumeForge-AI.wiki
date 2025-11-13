@@ -1,0 +1,57 @@
+What's coming next for ResumeForge-AI.
+Version 1.1 (December 2025)
+
+Web UI
+
+    React interface
+
+    Drag and drop portfolio files
+
+    Live resume preview
+
+    No command line needed
+
+More Templates
+
+    Modern (clean, minimal)
+
+    Executive (two-column, senior roles)
+
+    Minimalist (maximum whitespace)
+
+Version 1.2 (Q1 2026)
+
+API Integration
+
+    Pull GitHub metrics automatically (commits, stars, contributions)
+
+    Calculate real project impact from issue trackers
+
+    Import data from JIRA, Linear, or similar tools
+
+Why this matters: Stop guessing at metrics. Pull real numbers from systems that already track your work.
+Version 1.3 (Q2 2026)
+
+Smarter Features
+
+    Cover letter generation
+
+    Job description analyzer (paste a job posting, get resume suggestions)
+
+    Multi-language support (Spanish, French, German)
+
+Later Ideas
+
+Things we might build if there's interest:
+
+    Resume versioning and tracking
+
+    A/B test different versions
+
+    Direct LinkedIn export
+
+    Job board integration
+
+Want Something Else?
+
+Open an issue or discussion. This roadmap changes based on what people actually need.
